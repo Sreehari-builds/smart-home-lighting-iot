@@ -134,8 +134,8 @@ This provides a **user-friendly interface** for remote operation.
 
 ## 👨‍💻 Author
 
-**Sreehari P**
-**Tamanna J R**
+**Sreehari P,**
+**Tamanna J R,**
 **Sudip Saraan**
 
 ---
